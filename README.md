@@ -9,6 +9,10 @@ React + Vite corporate website starter based on the company-supplied product cat
 - Product category filters and product search
 - Product detail modal with CAS number where supplied
 - Product-specific enquiry prefill
+- Company logo supplied by the company, used in the header and footer
+- Company profile banner with leadership, product areas and services
+- Company head-office address banner
+- Leadership names and roles, two phone numbers, email and address transcribed from supplied company images
 - Contact details from the supplied catalogue
 - Web3Forms integration placeholder
 
@@ -41,5 +45,6 @@ npm run preview
 ## Important content notes
 - Product names and CAS numbers are based on the supplied two-page PDF catalogue. The CAS value for 2-Hydroxy-5-nitrobenzoic acid is reproduced as printed in the source catalogue.
 - Product artwork is an original CSS illustration for presentation only, not an actual photograph or a claim about the physical appearance of a supplied product.
-- No factory, certification, regulatory approval, address, leadership, or operational capability claims have been invented. Proposed business activities are labelled as proposed scope.
+- Company profile details (leadership, product areas, services, phone numbers and head-office address) are transcribed from the supplied company images. The provided banner also contains these details as an image.
+- The website does not claim certifications or regulatory approvals because supporting documents were not supplied. Proposed business activities from the company objects are labelled as proposed scope.
 - Confirm all legal/company information and product specifications before publishing.
